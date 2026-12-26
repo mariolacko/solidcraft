@@ -4317,7 +4317,7 @@
   "prefs.browser_hover_shows_origin": "Zobraziť položku počiatku pod ukazovateľom v prehliadači modelu",
   "prefs.browser_hover_shows_origin_help": "Ukázaním na rovinu, os alebo bod počiatku v prehliadači modelu sa položka zobrazí v pohľade, aj keď je skrytá. Pri vypnutí sa zvýrazní iba už zobrazená rovina počiatku.",
   "prefs.browser_reveal_on_hover": "Odkryť pri ukázaní myšou",
-  "prefs.browser_scroll_wheel": "Koliesko myši v prehliadači",
+  "prefs.browser_scroll_wheel": "Koliesko myši",
   "prefs.browser_scroll_wheel.always_pan": "Vždy posúvať",
   "prefs.browser_scroll_wheel.always_zoom": "Vždy približovať",
   "prefs.browser_scroll_wheel.automatic": "Automaticky",

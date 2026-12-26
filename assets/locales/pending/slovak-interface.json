@@ -607,7 +607,7 @@
     "forms.insert.position_cursor": "Pri kurzore",
     "forms.insert.position_middle": "Stred",
     "forms.insert.symmetry_off": "Vypnúť symetriu",
-    "forms.insert.symmetry_on": "Príkaz Vložiť bod pri zapnutej symetrii nefunguje.",
+    "forms.insert.symmetry_on": "Príkaz Vložiť bod pri zapnutej kruhovej symetrii nefunguje.",
     "forms.insert.unrefined_moves": "Na nezjemnenom tvare nová slučka posunie povrch, preto jej poloha zodpovedá náhľadu a môže sa líšiť od zadanej vzdialenosti. Pre presné umiestnenie najprv rovnomerne zjemnite všetky steny pozdĺž slučky. Povrch sa potom posunie iba mierne. Na hrane prechádzajúcej rovinou zrkadlenia možno slučku vložiť iba do stredu.",
     "forms.prototype.add_face": "Pridať stenu",
     "forms.prototype.create_primitive_locked": "Nový základný tvar by nahradil vaše úpravy. Ak chcete začať iným základným tvarom, vráťte úpravy späť alebo použite príkaz Zrušiť tvar.",
